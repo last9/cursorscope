@@ -30,7 +30,7 @@ jobs:
     strategy:
       matrix:
         # The engines.node floors (eMudhra-patched); test/node-runtime.test.js keeps them in sync.
-        node-version: ["22.23.4", "24.22.1", "26.12.1"]
+        node-version: ["22.23.4", "24.22.1", "26.15.1"]
     steps:
       - name: Checkout
         uses: actions/checkout@v4

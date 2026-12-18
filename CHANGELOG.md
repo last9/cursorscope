@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Raise the Node.js 26 floor to 26.15.1 (CVE-2026-143945, V8 `JSON.parse` memory corruption fixed in 26.15.1). Node 22 and 24 are not affected.
+
 ## [0.3.8] - 2026-10-22
 
 ### Changed
